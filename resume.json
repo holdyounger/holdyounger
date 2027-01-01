@@ -148,6 +148,13 @@
     ],
     "projectList": [
         {
+            "project_name": "漏洞应急防护（IIS 编译面注入 / 反序列化）",
+            "project_role": "防护方案落地与验证",
+            "project_time": "2026",
+            "project_desc": "参与 NemesIIS、金蝶 K3Cloud 等漏洞的应急防护方案实施。",
+            "project_content": "负责检测点与拦截策略设计，并参与回归验证。"
+        },
+        {
             "project_name": "Go语言并发服务器框架",
             "project_role": "独立开发者",
             "project_time": "2022.01 - 2022.02",
