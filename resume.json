@@ -54,6 +54,14 @@
         {
             "award_time": "2022.06",
             "award_info": "RTE 2022编程挑战赛三等奖"
+        },
+        {
+            "award_info": "软件设计师（软考中级）",
+            "award_time": "2024.05"
+        },
+        {
+            "award_info": "助理工程师（计算机技术与应用）",
+            "award_time": "2025.11"
         }
     ],
     "workExpList": [
@@ -64,7 +72,7 @@
                 "2023.09",
                 null
             ],
-            "work_desc": "主导弱密码检测系统和RASP产品研发，覆盖多种数据库与中间件的弱口令扫描，以及PHP/.NET运行时安全防护。\n\n【弱密码检测系统】\n· 支持MySQL、PostgreSQL、SQLServer、MongoDB、Oracle、ElasticSearch、ActiveMQ、Tomcat、Nginx、Jenkins等数据库和中间件弱口令扫描，统一检测框架，各引擎独立封装\n· 实现MD5、SHA1/256/512、SCRAM-SHA-256、APR_MD5、MSCASH2、Blowfish等密码哈希算法验证引擎，采用工厂模式动态创建对应验证器\n· 基于轻量级Hook框架对数据库进程认证API进行Inline Hook，运行时无侵入截获认证数据流，实现实时弱密码检测\n· 设计多级字典检测策略（空密码→用户名相同→用户字典→内置字典），分级评分兼顾检出率与误报控制\n· 实现定时周期扫描、实时监控扫描、系统启动扫描三种检测调度模式，通过RPC进行策略下发和结果上报\n· 支持域用户弱口令检测，集成密码哈希离线碰撞检测能力\n\n【RASP产品研发】\n· 主导PHP和.NET运行时的RASP探针开发和维护，在应用层实现攻击行为的实时检测与阻断\n· 实现SQL注入、命令执行、文件操作等Web攻击行为的实时检测与阻断\n· 深入分析JNDI注入、反序列化漏洞、内存马等常见应用层攻击手法，持续增强防御规则有效性\n· 基于C/C++核心能力，结合PHP、.NET运行时机制，实现多语言环境下的统一安全防护方案"
+            "work_desc": "负责 360 安全卫士（EPP）/ EDR / CWPP 相关模块的研发、维护与运营。\n\n【EPP / EDR 终端安全】\n· 负责终端侧行为监控模块：进程行为监控、文件操作拦截、网络流量过滤、账户采集、U盘管控等\n· 参与 Win10 盾甲模块开发与国际化适配；维护 Yara 扫描规则 20+ 项\n· 负责防暴力破解模块（登录爆破行为检测与拦截）；写过 HTTPS 流量捕获 demo\n\n【RASP 运行时防护】\n· 负责 PHP、.NET 运行时 RASP 探针的开发与维护，实现 SQL 注入、命令执行、文件操作等攻击的实时检测与阻断\n· 分析 JNDI 注入、反序列化漏洞、内存马等常见攻击手法，持续完善检测规则\n\n【弱口令检测】\n· 支持 MySQL、PostgreSQL、SQLServer、MongoDB、Oracle 等多种数据库/中间件弱口令扫描，基于 Inline Hook 截获认证数据流\n\n【检测规则运营 / 应急】\n· 搭建 CVE 情报驱动的检测规则运营工具链（Python，覆盖 28 类企业级应用）\n· 负责云端检测规则生产命中运营与误报治理（累计消除 7000+ 条误报上报）\n· 承接勒索事件取证日志分析，输出取证报告\n\n【ML】\n· 参与云查智能研判 ML 方案：TF-IDF + 线性模型 / 64M 小模型微调评估，C++/C# 端侧推理落地"
         },
         {
             "company_name": "奇安信网神信息技术（北京）股份有限公司",
@@ -98,7 +106,7 @@
         {
             "skill_name": "C/C++",
             "skill_level": 85,
-            "skill_desc": "精通C/C++，熟练掌握面向对象、STL，对设计模式有深入理解，6年安全开发主力语言",
+            "skill_desc": "C/C++ 为 6 年安全开发主力语言；熟悉面向对象、STL，有设计模式实际使用经验",
             "dataIndex": 0
         },
         {
@@ -110,7 +118,7 @@
         {
             "skill_name": "安全领域",
             "skill_level": 80,
-            "skill_desc": "弱密码检测、RASP探针开发（PHP/.NET）、零信任架构、主机安全防护、攻防对抗",
+            "skill_desc": "EPP/EDR 终端安全、RASP 探针开发（PHP/.NET）、弱口令检测、零信任架构、检测规则运营与误报治理",
             "dataIndex": 2
         },
         {
@@ -180,10 +188,15 @@
             "work_name": "Qt 桌面时钟",
             "work_desc": "Qt开发的一款桌面时钟软件，含每日一言功能，可自定义样式",
             "visit_link": "https://github.com/holdyounger/Qt-DesktopClock"
+        },
+        {
+            "work_name": "ClipSense 剪贴板助手",
+            "work_desc": "Windows/macOS 剪贴板历史与语义搜索工具（Electron + TypeScript，本地语义模型、离线 OCR）",
+            "visit_link": "https://github.com/holdyounger/ClipSense"
         }
     ],
     "aboutme": {
-        "aboutme_desc": "🔥 6年安全开发经验，从工控安全到企业级网络安全，从终端主机防护到运行时应用自保护，从弱密码检测到零信任架构，逐步构建了「端点→网络→应用→数据」全链路安全视野\n📖 技术博客累计5万+阅读量、180+点赞，持续输出技术影响力（CSDN: blog.csdn.net/Fuel_Ming | 博客: fole-del.github.io）\n🌱 在校获得两次三等奖学金、两次单项奖学金，多次获得「校优秀志愿者」称号，完成国家级大创项目\n🛠️ 熟练使用 Visual Studio、WinDBG、Process Explorer、Procdump、GDB 等开发调试工具\n💡 热爱技术钻研，始终追求代码质量与安全性的平衡，致力于成为一名有深度、有广度、能打硬仗的安全架构师"
+        "aboutme_desc": "🔥 6 年安全开发经验：从终端主机防护（EPP/EDR）到运行时应用自保护（RASP），再到检测规则运营与云端研判\n📖 技术博客累计 5 万+ 阅读量、180+ 点赞（CSDN: blog.csdn.net/Fuel_Ming | 博客: holdyounger.github.io）\n🌱 在校获得两次三等奖学金、两次单项奖学金、校优秀志愿者，完成国家级大创项目\n🛠️ 常用 Visual Studio、WinDBG、Process Explorer、Procdump、GDB\n💡 关注代码质量与安全的平衡，持续积累检测规则与应急经验"
     },
     "theme": {
         "color": "#2f5785",
